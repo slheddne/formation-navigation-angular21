@@ -1,0 +1,16 @@
+<div class="jumbotron"><h1>Gardons le contact...</h1></div>
+
+<div class="card p-3" style="margin: auto; max-width: 350px">
+  @if (!message) {
+    <section>
+      <div class="form-group">
+        <input [(ngModel)]="email" type="text" class="form-control" placeholder="mon email" />
+      </div>
+      <div class="form-group">
+        <input type="button" value="Valider" class="btn btn-success" (click)="save()" />
+      </div>
+    </section>
+  } @else {
+    <div class="alert alert-success">{{ message }}</div>
+  }
+</div>

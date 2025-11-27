@@ -1,0 +1,27 @@
+<div class="jumbotron">
+  <h1>Tous nos produits</h1>
+</div>
+
+<button [routerLink]="[111]" class="btn btn-lg btn-dark text-center m-2">
+  <i class="fa fa-2x fa-car"></i>
+</button>
+
+<button [routerLink]="[222]" class="btn btn-lg btn-primary text-center m-2">
+  <i class="fa fa-2x fa-motorcycle"></i>
+</button>
+
+<button [routerLink]="[333]" class="btn btn-lg btn-success text-center m-2">
+  <i class="fa fa-2x fa-plane"></i>
+</button>
+
+<button [routerLink]="[444]" class="btn btn-lg btn-danger text-center m-2">
+  <i class="fa fa-2x fa-bicycle"></i>
+</button>
+
+<button (click)="goArticleAbsolute(785)" class="btn btn-lg btn-warning text-center m-2">
+  <i class="fa fa-2x fa-bus"></i>
+</button>
+
+<button (click)="goArticleRelative(999)" class="btn btn-lg btn-info text-center m-2">
+  <i class="fa fa-2x fa-rocket"></i>
+</button>

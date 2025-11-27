@@ -1,0 +1,28 @@
+<section class="container-fluid">
+  <nav>
+    <ul class="nav bg-dark">
+      <li routerLinkActive="bg-success" class="nav-item">
+        <a routerLink="/accueil" class="nav-link text-light">Accueil</a>
+      </li>
+      <li routerLinkActive="bg-success" class="nav-item">
+        <a routerLink="/nos-produits" class="nav-link text-light">Catalogue</a>
+      </li>
+      <li routerLinkActive="bg-success" class="nav-item">
+        <a routerLink="/contact" class="nav-link text-light">Contact</a>
+      </li>
+      <li routerLinkActive="bg-success" class="nav-item">
+        <a routerLink="/a-propos" class="nav-link text-light">A Propos</a>
+      </li>
+    </ul>
+  </nav>
+
+  <main>
+    <router-outlet></router-outlet>
+  </main>
+
+  <footer>
+    <hr />
+    &copy;{{ currentYear }} | <a [routerLink]="['/nos-produits', 888]"><i class="fa fa-gift"></i></a> | <a [routerLink]="['/nos-produits', 'bug']"><i class="fa fa-bug"></i></a> |
+    <a href="http://www.olivierastre.fr">olivierastre.fr</a>
+  </footer>
+</section>

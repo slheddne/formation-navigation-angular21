@@ -1,0 +1,21 @@
+<div class="jumbotron">
+  <h1>
+    Produit n°
+    <!-- <span class="badge badge-warning">{{ articleId$ | async }}</span> -->
+    <span class="badge badge-warning">{{ articleIdSignal() }}</span>
+  </h1>
+</div>
+
+<section class="text-center m-5">
+  <button [routerLink]="['..', articleIdSignal() - 1]" class="btn btn-dark mr-5">
+    <i class="fa fa-arrow-left fa-3x"></i>
+  </button>
+  <button [routerLink]="['..', articleIdSignal() + 1]" class="btn btn-dark">
+    <i class="fa fa-arrow-right fa-3x"></i>
+  </button>
+</section>
+
+<button [routerLink]="['..']" class="btn btn-light">
+  <i class="fa fa-arrow-circle-o-left"></i>
+  retour au catalogue
+</button>
